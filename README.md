@@ -21,7 +21,7 @@ The package isn't on Packagist yet. Add the GitHub repository to your project's 
 Then require it:
 
 ```bash
-composer require foamycastle/counter:dev-main
+composer require foamycastle/counter:^0.1
 ```
 
 ## Quick start
