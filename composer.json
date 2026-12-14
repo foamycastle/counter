@@ -1,0 +1,21 @@
+{
+  "name": "foamycastle/counter",
+  "description": "A library of objects that count",
+  "license": ["MIT"],
+  "require": {
+    "php": "^8.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "13.5.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "Foamycastle\\Counter\\": "src"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Foamycastle\\Counter\\Tests\\": "tests"
+    }
+  }
+}

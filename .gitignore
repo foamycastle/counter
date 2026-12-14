@@ -1,0 +1,4 @@
+vendor
+tester.php
+.phpunit.result.cache
+.idea
